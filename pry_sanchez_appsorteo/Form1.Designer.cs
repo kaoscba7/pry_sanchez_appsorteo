@@ -34,7 +34,7 @@
             lblSorteo_de_moto = new Label();
             lblFecha_de_sorteo = new Label();
             lblCantidada_de_participantes = new Label();
-            dateTimePicker1 = new DateTimePicker();
+            txtdateTimePicker1 = new DateTimePicker();
             SuspendLayout();
             // 
             // btmRegistar
@@ -49,7 +49,7 @@
             // 
             // txtSorteo
             // 
-            txtSorteo.Location = new Point(169, 48);
+            txtSorteo.Location = new Point(131, 48);
             txtSorteo.Name = "txtSorteo";
             txtSorteo.Size = new Size(181, 23);
             txtSorteo.TabIndex = 1;
@@ -57,7 +57,7 @@
             // 
             // txtCantidad_Particiapntes
             // 
-            txtCantidad_Particiapntes.Location = new Point(169, 173);
+            txtCantidad_Particiapntes.Location = new Point(160, 173);
             txtCantidad_Particiapntes.Name = "txtCantidad_Particiapntes";
             txtCantidad_Particiapntes.Size = new Size(52, 23);
             txtCantidad_Particiapntes.TabIndex = 3;
@@ -66,7 +66,7 @@
             // lblSorteo_de_moto
             // 
             lblSorteo_de_moto.AutoSize = true;
-            lblSorteo_de_moto.Location = new Point(54, 56);
+            lblSorteo_de_moto.Location = new Point(12, 56);
             lblSorteo_de_moto.Name = "lblSorteo_de_moto";
             lblSorteo_de_moto.Size = new Size(106, 15);
             lblSorteo_de_moto.TabIndex = 4;
@@ -75,7 +75,7 @@
             // lblFecha_de_sorteo
             // 
             lblFecha_de_sorteo.AutoSize = true;
-            lblFecha_de_sorteo.Location = new Point(51, 118);
+            lblFecha_de_sorteo.Location = new Point(12, 118);
             lblFecha_de_sorteo.Name = "lblFecha_de_sorteo";
             lblFecha_de_sorteo.Size = new Size(93, 15);
             lblFecha_de_sorteo.TabIndex = 5;
@@ -91,19 +91,19 @@
             lblCantidada_de_participantes.Text = "Cantidad de participantes";
             lblCantidada_de_participantes.Click += label3_Click;
             // 
-            // dateTimePicker1
+            // txtdateTimePicker1
             // 
-            dateTimePicker1.Location = new Point(150, 112);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(200, 23);
-            dateTimePicker1.TabIndex = 7;
+            txtdateTimePicker1.Location = new Point(131, 112);
+            txtdateTimePicker1.Name = "txtdateTimePicker1";
+            txtdateTimePicker1.Size = new Size(200, 23);
+            txtdateTimePicker1.TabIndex = 7;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(397, 310);
-            Controls.Add(dateTimePicker1);
+            Controls.Add(txtdateTimePicker1);
             Controls.Add(lblCantidada_de_participantes);
             Controls.Add(lblFecha_de_sorteo);
             Controls.Add(lblSorteo_de_moto);
@@ -124,6 +124,6 @@
         private Label lblSorteo_de_moto;
         private Label lblFecha_de_sorteo;
         private Label lblCantidada_de_participantes;
-        private DateTimePicker dateTimePicker1;
+        private DateTimePicker txtdateTimePicker1;
     }
 }
